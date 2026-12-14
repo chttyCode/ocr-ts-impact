@@ -1,0 +1,28 @@
+{
+  "name": "ocr-ts-impact",
+  "version": "0.1.0",
+  "description": "MCP server for open-code-review: TypeScript language-service impact analysis (changed exports, references, new type errors) for React/TypeScript changesets.",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "main": "dist/src/server.js",
+  "bin": {
+    "ocr-ts-impact": "dist/src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test dist/test/",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20"
+  }
+}
